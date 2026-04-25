@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 
 :root {
   --background: #ffffff;
@@ -8,8 +8,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-baloo: var(--font-baloo-2);
+  --font-hind: var(--font-hind);
+  --font-kannada: var(--font-noto-kannada);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +24,70 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+} */
+
+@import "tailwindcss";
+
+:root {
+  /* ── Background ── */
+  --color-bg: #fffaf5;
+
+  /* ── Brand / Primary ── */
+  --color-primary: #e07b2a;
+  --color-primary-hover: #c85a1a;
+
+  /* ── Typography ── */
+  --color-heading: #2d2d2d;
+  --color-body: #555555;
+
+  /* ── Cards ── */
+  --color-card-bg: #ffffff;
+  --color-card-border: #f0d5b8;
+
+  /* ── Badges / Tags ── */
+  --color-cream: #fff0dc;
+  --color-cream-text: #854f0b;
+
+  /* ── Navbar + Footer ── */
+  --color-nav: #2d2d2d;
+  --color-footer: #2d2d2d;
+
+  /* ── Fonts ── */
+  --font-baloo: var(--font-baloo-2);
+  --font-hind: var(--font-hind);
+  --font-kannada: var(--font-noto-kannada);
 }
+
+@theme inline {
+  /* ── Fonts ── */
+  --font-baloo: var(--font-baloo-2);
+  --font-hind: var(--font-hind);
+  --font-kannada: var(--font-noto-kannada);
+
+  /* ── Colors ── */
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-heading: var(--color-heading);
+  --color-body: var(--color-body);
+  --color-bg: var(--color-bg);
+  --color-card-bg: var(--color-card-bg);
+  --color-card-border: var(--color-card-border);
+  --color-cream: var(--color-cream);
+  --color-cream-text: var(--color-cream-text);
+  --color-nav: var(--color-nav);
+  --color-footer: var(--color-footer);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-body);
+  font-family: var(--font-hind), sans-serif;
+}
+
+/* h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-baloo), sans-serif;
+  color: var(--color-heading);
+} */
